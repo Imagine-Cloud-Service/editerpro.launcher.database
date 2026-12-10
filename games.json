@@ -1,0 +1,13 @@
+[
+  {
+    "id": "owgp",
+    "name": "Open World Grand Prix",
+    "version": "1.0.0",
+    "category": "Racing",
+    "size": "153 MB",
+    "description": "A racing experience shaped around speed, competition, and the pursuit of the perfect lap.",
+    "cover": "https://github.com/editerpros/owgp.official/blob/main/assets/owgp-race.png?raw=true",
+    "downloadUrl": "https://github.com/Imagine-Cloud-Service/owgp-source/releases/download/v1.0.1/OWGP-win-x64.zip",
+    "executable": "OWGP.exe"
+  }
+]
